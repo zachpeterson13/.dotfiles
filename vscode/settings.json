@@ -2,7 +2,7 @@
   // ================= Appearance =================
   "workbench.colorTheme": "Catppuccin Frappé",
   "workbench.iconTheme": "catppuccin-frappe",
-  "editor.fontFamily": "Monocraft, Menlo, Monaco, 'Courier New', monospace",
+  "editor.fontFamily": "'CaskaydiaCove NFM', Menlo, Monaco, 'Courier New', monospace",
   "window.zoomLevel": 2,
   "editor.cursorStyle": "block",
   "editor.cursorBlinking": "solid",
